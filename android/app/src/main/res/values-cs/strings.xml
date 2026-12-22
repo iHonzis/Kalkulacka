@@ -1,0 +1,178 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AlCaf</string>
+
+    <!-- Navigation & Common -->
+    <string name="edit">Upravit</string>
+    <string name="me">Já</string>
+    <string name="default_label">Výchozí</string>
+    <string name="cancel">Zrušit</string>
+    <string name="ok">OK</string>
+    <string name="save">Uložit</string>
+    <string name="add">Přidat</string>
+    <string name="more">Více</string>
+    <string name="today">dnes</string>
+    <string name="of_max">ze %1$d</string>
+
+    <!-- Tabs & Main Screens -->
+    <string name="alcohol">Alkohol</string>
+    <string name="caffeine">Kofein</string>
+    <string name="alcohol_tracker">Alkohol Kalkulačka</string>
+    <string name="caffeine_tracker">Kofeinová Kalkulačka</string>
+    <string name="standard_drinks">Běžných nápojů</string>
+    <string name="caffeine_mg">Kofein (mg)</string>
+    <string name="add_drink">Přidat Nápoj</string>
+    <string name="when_off_alcohol">Střízliví budete ve:</string>
+    <string name="when_off_caffeine">Efekt kofeinu vyprší ve:</string>
+    <string name="already_sober">Již střízlivý</string>
+    <string name="empty_caffeine">Efekt vyprchal</string>
+    <string name="bac">ALK</string>
+    <string name="drinks">Nápojů</string>
+    <string name="summary_title">Dnešní souhrn</string>
+    <string name="mg_active">Aktivní mg</string>
+    <string name="alc_disclaimer">Alkohol může být návykový. Daný výsledek je vypočten z průměrného metabolismu zadaného jedince.</string>
+    <string name="caffeine_disclaimer">Kofein může být návykový. Daný výsledek je vypočten z průměrného metabolismu zadaného jedince.</string>
+
+    <!-- Drink Entry -->
+    <string name="popular">Populární</string>
+    <string name="custom">Vlastní</string>
+    <string name="drink_details">Detaily nápoje</string>
+    <string name="drink_name">Název nápoje</string>
+    <string name="amount">Množství</string>
+    <string name="unit">Jednotka</string>
+    <string name="alcohol_content">Obsah alkoholu</string>
+    <string name="alcohol_percent">Alkohol %</string>
+    <string name="total_drink_strength">Celková síla drinku</string>
+    <string name="caffeine_content">Obsah kofeinu</string>
+    <string name="coffee_in_grams">Káva v gramech</string>
+    <string name="validation_error">Chyba validace</string>
+    <string name="please_enter_valid_amount">Zadejte platné množství</string>
+    <string name="error_drink_size_max">Velikost nápoje nemůže překročit %1$d %2$s</string>
+    <string name="error_drink_size_min">Velikost nápoje musí být větší než 0</string>
+    <string name="error_alcohol_negative">Procento alkoholu nemůže být záporné</string>
+    <string name="error_alcohol_max">Procento alkoholu nemůže překročit %1$d%%</string>
+    <string name="error_caffeine_negative">Obsah kofeinu nemůže být záporný</string>
+    <string name="error_caffeine_max">Obsah kofeinu nemůže překročit %1$dmg</string>
+
+    <!-- Profile -->
+    <string name="my_profile">Můj profil</string>
+    <string name="personal_information">Osobní údaje</string>
+    <string name="age">Věk</string>
+    <string name="years">let</string>
+    <string name="gender">Pohlaví</string>
+    <string name="male">Muž</string>
+    <string name="female">Žena</string>
+    <string name="physical_measurements">Fyzické údaje</string>
+    <string name="weight">Váha</string>
+    <string name="height">Výška</string>
+    <string name="health_information">Zdravotní informace</string>
+    <string name="bmi">BMI</string>
+    <string name="bmi_category">Kategorie BMI</string>
+    <string name="underweight">Podváha</string>
+    <string name="normal">Normální</string>
+    <string name="overweight">Nadváha</string>
+    <string name="obese">Obezita</string>
+    <string name="report_feedback">Nahlásit chybu</string>
+    <string name="tutorial">Tutoriál</string>
+    <string name="about">O aplikaci</string>
+
+    <!-- History -->
+    <string name="history_alcohol">Historie alkoholu</string>
+    <string name="history_caffeine">Historie kofeinu</string>
+    <string name="no_drinks_alcohol">Žádné alkoholické nápoje nejsou zaznamenány</string>
+    <string name="no_drinks_caffeine">Žádné kofeinové nápoje nejsou zaznamenány</string>
+    <string name="duplicate">Duplikovat</string>
+    <string name="edit_time">Upravit čas</string>
+    <string name="edit_time_for">Upravit čas pro %1$s</string>
+    <string name="delete">Smazat</string>
+    <string name="delete_all">Smazat vše</string>
+    <string name="delete_all_drinks">Smazat všechny nápoje</string>
+    <string name="are_you_sure">Jste si jisti?</string>
+    <string name="delete_all_message">Tímto trvale smažete všechny zaznamenané nápoje (%1$d %2$s)</string>
+
+    <!-- About -->
+    <string name="about_alcohol_desc">Tato aplikace používá Widmarkovu metodu pro výpočet obsahu alkoholu v krvi (ALK).</string>
+    <string name="calculation">Výpočet:</string>
+    <string name="bac_formula">‰ ALK = (Objem × % Alkoholu × 0,789) / (Tělesná hmotnost × Konstanta) × 1000</string>
+    <string name="where">Kde:</string>
+    <string name="bac_where_volume">• Objem: Objem nápoje v ml</string>
+    <string name="bac_where_percent">• % Alkoholu: Procentuální obsah alkoholu v nápoji</string>
+    <string name="bac_where_density">• 0,789: Hustota ethanolu (g/cm³)</string>
+    <string name="bac_where_weight">• Tělesná hmotnost: Váha uživatele v kg</string>
+    <string name="bac_where_constant">• Konstanta: Podíl vody v těle (Widmarkův faktor r upravený dle BMI podle Searla)</string>
+    <string name="sources">Zdroje:</string>
+    <string name="about_caffeine_desc">Tato aplikace používá kinetiku prvního řádu pro výpočet metabolismu kofeinu, protože kofein se neodstraňuje lineárně.</string>
+    <string name="caffeine_formula">m(t) = m₀ × e^(-t × ln2 / t₁/₂)</string>
+    <string name="caf_where_mt">• m(t): Množství kofeinu v čase t</string>
+    <string name="caf_where_m0">• m₀: Počáteční množství kofeinu v mg</string>
+    <string name="caf_where_t">• t: Uběhlý čas v hodinách</string>
+    <string name="caf_where_half">• t₁/₂: Poločas rozpadu kofeinu (průměrně 5 hodin, liší se dle věku)</string>
+    <string name="caf_where_e">• e: Eulerovo číslo (exponenciální úbytek)</string>
+
+    <!-- What's New -->
+    <string name="whats_new_title">Co je nového v AlCaf</string>
+    <string name="whats_new_close">Pokračovat</string>
+    <string name="feature_splash_screen">Splash obrazovka s novinkami</string>
+    <string name="feature_splash_screen_desc">Zjistěte poslední aktualizace a nové funkce</string>
+    <string name="feature_duplicate_drink">Duplikovat nápoj dlouhým stisknutím</string>
+    <string name="feature_duplicate_drink_desc">Podržte prst na nápoji a duplikujte ho</string>
+    <string name="feature_tutorial_profile">Tutoriál v Profilu</string>
+    <string name="feature_tutorial_profile_desc">Nový průvodce pro nastavení svého profilu</string>
+
+    <!-- Tutorial -->
+    <string name="tutorial_title">AlCaf Tracker</string>
+    <string name="tutorial_close">Začít</string>
+    <string name="tutorial_step_1">Nastavit věk a váhu</string>
+    <string name="tutorial_step_1_desc">Klikněte na Já a nastavte svůj věk a váhu</string>
+    <string name="tutorial_step_2">Přidejte nápoje</string>
+    <string name="tutorial_step_2_desc">Zadejte nápoje - známé nebo vlastní</string>
+    <string name="tutorial_step_3">Spravujte nápoje</string>
+    <string name="tutorial_step_3_desc">Upravte, kopírujte (dlouhý stisk) a odstraňujte je v Historii</string>
+    <string name="tutorial_step_4">Sdělte nám svůj názor</string>
+    <string name="tutorial_step_4_desc">Zanechte recenzi nebo nahlaste chyby</string>
+
+    <!-- Shortcuts -->
+    <string name="shortcut_log_alcohol_title">Zapsat Alkohol</string>
+    <string name="shortcut_log_alcohol_subtitle">Rychle zapsat alkoholický nápoj</string>
+    <string name="shortcut_log_caffeine_title">Zapsat Kofein</string>
+    <string name="shortcut_log_caffeine_subtitle">Rychle zapsat kofeinový nápoj</string>
+
+    <!-- Popular Drink Names -->
+    <string name="drink_beer_10">Pivo 10º</string>
+    <string name="drink_beer_11">Pivo 11º</string>
+    <string name="drink_beer_12">Pivo 12º</string>
+    <string name="drink_wine_glass">Sklenka vína</string>
+    <string name="drink_wine_bottle">Láhev vína</string>
+    <string name="drink_vodka">Vodka</string>
+    <string name="drink_champagne">Šampaňské</string>
+    <string name="drink_cider">Cider</string>
+    <string name="drink_absinth">Absint</string>
+    <string name="drink_gin_tonic">Gin Tonic</string>
+    <string name="drink_moscow_mule">Moskevská Mula</string>
+    <string name="drink_cuba_libre">Cuba Libre</string>
+    <string name="drink_mojito">Mojito</string>
+    <string name="drink_whiskey">Whiskey</string>
+    <string name="drink_rum">Rum</string>
+    <string name="drink_green">Zelená</string>
+    <string name="drink_jager">Jägermeister</string>
+    <string name="drink_lemond">B Lemond</string>
+    <string name="drink_red_bull">Red Bull</string>
+    <string name="drink_monster">Monster</string>
+    <string name="drink_monster_ultra">Monster Ultra</string>
+    <string name="drink_crazy_wolf">Crazy Wolf</string>
+    <string name="drink_tiger">Tiger</string>
+    <string name="drink_rockstar">Rockstar</string>
+    <string name="drink_big_shock">Big Shock</string>
+    <string name="drink_espresso">Espresso</string>
+    <string name="drink_double_espresso">Dvojité espresso</string>
+    <string name="drink_cappuccino">Cappuccino</string>
+    <string name="drink_latte">Caffè Latte</string>
+    <string name="drink_flat_white">Flat White</string>
+    <string name="drink_green_tea">Zelený čaj</string>
+    <string name="drink_black_tea">Černý čaj</string>
+    <string name="drink_americano">Americano</string>
+    <string name="drink_coca_cola">Coca-Cola</string>
+    <string name="drink_pepsi">Pepsi</string>
+    <string name="drink_kofola">Kofola</string>
+</resources>
+

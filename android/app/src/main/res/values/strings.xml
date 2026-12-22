@@ -1,0 +1,178 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AlCaf</string>
+
+    <!-- Navigation & Common -->
+    <string name="edit">Edit</string>
+    <string name="me">Me</string>
+    <string name="default_label">Default</string>
+    <string name="cancel">Cancel</string>
+    <string name="ok">OK</string>
+    <string name="save">Save</string>
+    <string name="add">Add</string>
+    <string name="more">More</string>
+    <string name="today">today</string>
+    <string name="of_max">of %1$d</string>
+
+    <!-- Tabs & Main Screens -->
+    <string name="alcohol">Alcohol</string>
+    <string name="caffeine">Caffeine</string>
+    <string name="alcohol_tracker">Alcohol Tracker</string>
+    <string name="caffeine_tracker">Caffeine Tracker</string>
+    <string name="standard_drinks">Standard Drinks</string>
+    <string name="caffeine_mg">Caffeine (mg)</string>
+    <string name="add_drink">Add Drink</string>
+    <string name="when_off_alcohol">You will be sober at:</string>
+    <string name="when_off_caffeine">Caffeine effect wears off at:</string>
+    <string name="already_sober">Already sober</string>
+    <string name="empty_caffeine">Effect has worn off</string>
+    <string name="bac">BAC</string>
+    <string name="drinks">Drinks</string>
+    <string name="summary_title">Today\'s Summary</string>
+    <string name="mg_active">mg Active</string>
+    <string name="alc_disclaimer">Alcohol can be addictive. The results shown are based on average metabolism rates.</string>
+    <string name="caffeine_disclaimer">Caffeine can be addictive. The results shown are based on average metabolism rates.</string>
+
+    <!-- Drink Entry -->
+    <string name="popular">Popular</string>
+    <string name="custom">Custom</string>
+    <string name="drink_details">Drink Details</string>
+    <string name="drink_name">Drink name</string>
+    <string name="amount">Amount</string>
+    <string name="unit">Unit</string>
+    <string name="alcohol_content">Alcohol Content</string>
+    <string name="alcohol_percent">Alcohol %</string>
+    <string name="total_drink_strength">Total drink strength</string>
+    <string name="caffeine_content">Caffeine Content</string>
+    <string name="coffee_in_grams">Coffee in grams</string>
+    <string name="validation_error">Validation Error</string>
+    <string name="please_enter_valid_amount">Please enter a valid amount</string>
+    <string name="error_drink_size_max">Drink size cannot exceed %1$d %2$s</string>
+    <string name="error_drink_size_min">Drink size must be greater than 0</string>
+    <string name="error_alcohol_negative">Alcohol percentage cannot be negative</string>
+    <string name="error_alcohol_max">Alcohol percentage cannot exceed %1$d%%</string>
+    <string name="error_caffeine_negative">Caffeine content cannot be negative</string>
+    <string name="error_caffeine_max">Caffeine content cannot exceed %1$dmg</string>
+
+    <!-- Profile -->
+    <string name="my_profile">My Profile</string>
+    <string name="personal_information">Personal Information</string>
+    <string name="age">Age</string>
+    <string name="years">years</string>
+    <string name="gender">Gender</string>
+    <string name="male">Male</string>
+    <string name="female">Female</string>
+    <string name="physical_measurements">Physical Measurements</string>
+    <string name="weight">Weight</string>
+    <string name="height">Height</string>
+    <string name="health_information">Health Information</string>
+    <string name="bmi">BMI</string>
+    <string name="bmi_category">BMI Category</string>
+    <string name="underweight">Underweight</string>
+    <string name="normal">Normal</string>
+    <string name="overweight">Overweight</string>
+    <string name="obese">Obese</string>
+    <string name="report_feedback">Report feedback</string>
+    <string name="tutorial">Tutorial</string>
+    <string name="about">About</string>
+
+    <!-- History -->
+    <string name="history_alcohol">Alcohol History</string>
+    <string name="history_caffeine">Caffeine History</string>
+    <string name="no_drinks_alcohol">No alcohol recorded</string>
+    <string name="no_drinks_caffeine">No caffeine recorded</string>
+    <string name="duplicate">Duplicate</string>
+    <string name="edit_time">Edit Time</string>
+    <string name="edit_time_for">Edit Time for %1$s</string>
+    <string name="delete">Delete</string>
+    <string name="delete_all">Delete All</string>
+    <string name="delete_all_drinks">Delete All Drinks</string>
+    <string name="are_you_sure">Are you sure?</string>
+    <string name="delete_all_message">This will permanently delete all %1$d recorded %2$s drinks</string>
+
+    <!-- About -->
+    <string name="about_alcohol_desc">This app uses Widmark\'s method to calculate blood alcohol content (BAC).</string>
+    <string name="calculation">Calculation:</string>
+    <string name="bac_formula">‰ BAC = (Volume × % Alcohol × 0.789) / (Body Weight × Constant) × 1000</string>
+    <string name="where">Where:</string>
+    <string name="bac_where_volume">• Volume: Drink volume in ml</string>
+    <string name="bac_where_percent">• % Alcohol: Alcohol percentage of the drink</string>
+    <string name="bac_where_density">• 0.789: Density of ethanol (g/cm³)</string>
+    <string name="bac_where_weight">• Body Weight: User\'s weight in kg</string>
+    <string name="bac_where_constant">• Constant: Proportion of water in the body (Searle BMI-adjusted Widmark r)</string>
+    <string name="sources">Sources:</string>
+    <string name="about_caffeine_desc">This app uses first-order kinetics to calculate caffeine metabolism, as caffeine is not eliminated linearly.</string>
+    <string name="caffeine_formula">m(t) = m₀ × e^(-t × ln2 / t₁/₂)</string>
+    <string name="caf_where_mt">• m(t): Caffeine amount at time t</string>
+    <string name="caf_where_m0">• m₀: Initial caffeine amount in mg</string>
+    <string name="caf_where_t">• t: Time elapsed in hours</string>
+    <string name="caf_where_half">• t₁/₂: Half-life of caffeine (avg 5 hours, varies with age)</string>
+    <string name="caf_where_e">• e: Euler\'s number (exponential decay)</string>
+
+    <!-- What's New -->
+    <string name="whats_new_title">What\'s New in AlCaf</string>
+    <string name="whats_new_close">Continue</string>
+    <string name="feature_splash_screen">Splash Screen with New Features</string>
+    <string name="feature_splash_screen_desc">Learn about the latest updates and new features</string>
+    <string name="feature_duplicate_drink">Duplicate Drink by Long Press</string>
+    <string name="feature_duplicate_drink_desc">Hold your finger on a drink to duplicate it</string>
+    <string name="feature_tutorial_profile">Tutorial in Me View</string>
+    <string name="feature_tutorial_profile_desc">New guide to set up your profile</string>
+
+    <!-- Tutorial -->
+    <string name="tutorial_title">AlCaf Tracker</string>
+    <string name="tutorial_close">Get Started</string>
+    <string name="tutorial_step_1">Set Your Age and Weight</string>
+    <string name="tutorial_step_1_desc">Tap Me and set your age and weight</string>
+    <string name="tutorial_step_2">Add Drinks</string>
+    <string name="tutorial_step_2_desc">Enter your drinks, known or custom</string>
+    <string name="tutorial_step_3">Manage Drinks</string>
+    <string name="tutorial_step_3_desc">Edit, copy (long press) and delete them in History</string>
+    <string name="tutorial_step_4">Leave Your Feedback</string>
+    <string name="tutorial_step_4_desc">Feel free to leave a review or report bugs</string>
+
+    <!-- Shortcuts -->
+    <string name="shortcut_log_alcohol_title">Log Alcohol</string>
+    <string name="shortcut_log_alcohol_subtitle">Quickly log an alcoholic drink</string>
+    <string name="shortcut_log_caffeine_title">Log Caffeine</string>
+    <string name="shortcut_log_caffeine_subtitle">Quickly log a caffeinated drink</string>
+
+    <!-- Popular Drink Names -->
+    <string name="drink_beer_10">Beer 10º</string>
+    <string name="drink_beer_11">Beer 11º</string>
+    <string name="drink_beer_12">Beer 12º</string>
+    <string name="drink_wine_glass">Wine Glass</string>
+    <string name="drink_wine_bottle">Wine Bottle</string>
+    <string name="drink_vodka">Vodka</string>
+    <string name="drink_champagne">Champagne</string>
+    <string name="drink_cider">Cider</string>
+    <string name="drink_absinth">Absinth</string>
+    <string name="drink_gin_tonic">Gin Tonic</string>
+    <string name="drink_moscow_mule">Moscow Mule</string>
+    <string name="drink_cuba_libre">Cuba Libre</string>
+    <string name="drink_mojito">Mojito</string>
+    <string name="drink_whiskey">Whiskey</string>
+    <string name="drink_rum">Rum</string>
+    <string name="drink_green">Green</string>
+    <string name="drink_jager">Jägermeister</string>
+    <string name="drink_lemond">B Lemond</string>
+    <string name="drink_red_bull">Red Bull</string>
+    <string name="drink_monster">Monster</string>
+    <string name="drink_monster_ultra">Monster Ultra</string>
+    <string name="drink_crazy_wolf">Crazy Wolf</string>
+    <string name="drink_tiger">Tiger</string>
+    <string name="drink_rockstar">Rockstar</string>
+    <string name="drink_big_shock">Big Shock</string>
+    <string name="drink_espresso">Espresso</string>
+    <string name="drink_double_espresso">Double Espresso</string>
+    <string name="drink_cappuccino">Cappuccino</string>
+    <string name="drink_latte">Caffè Latte</string>
+    <string name="drink_flat_white">Flat White</string>
+    <string name="drink_green_tea">Green Tea</string>
+    <string name="drink_black_tea">Black Tea</string>
+    <string name="drink_americano">Americano</string>
+    <string name="drink_coca_cola">Coca-Cola</string>
+    <string name="drink_pepsi">Pepsi</string>
+    <string name="drink_kofola">Kofola</string>
+</resources>
+

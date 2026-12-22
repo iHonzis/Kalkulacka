@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut
+        android:shortcutId="log-alcohol"
+        android:enabled="true"
+        android:shortcutShortLabel="@string/shortcut_log_alcohol_title"
+        android:shortcutLongLabel="@string/shortcut_log_alcohol_subtitle">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:targetPackage="com.janhes.alcaf"
+            android:targetClass="com.janhes.alcaf.MainActivity">
+            <extra
+                android:name="com.janhes.alcaf.SHORTCUT"
+                android:value="log-alcohol" />
+        </intent>
+    </shortcut>
+
+    <shortcut
+        android:shortcutId="log-caffeine"
+        android:enabled="true"
+        android:shortcutShortLabel="@string/shortcut_log_caffeine_title"
+        android:shortcutLongLabel="@string/shortcut_log_caffeine_subtitle">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:targetPackage="com.janhes.alcaf"
+            android:targetClass="com.janhes.alcaf.MainActivity">
+            <extra
+                android:name="com.janhes.alcaf.SHORTCUT"
+                android:value="log-caffeine" />
+        </intent>
+    </shortcut>
+</shortcuts>
+
